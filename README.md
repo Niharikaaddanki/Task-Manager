@@ -81,6 +81,9 @@ Export tasks as JSON
 
 💻 Version-controlled on GitHub
 
+🔗 Live Demo: (https://niharikaaddanki.github.io/Task-Manager/)
+💾 Repository Link: (https://github.com/Niharikaaddanki/Task-Manager)
+
 
 🧾 Results
 
@@ -119,9 +122,9 @@ Works seamlessly across all devices
 
 📚 References
 
-[https://getbootstrap.com/docs/5.3/getting-started/introduction/)]
+https://getbootstrap.com/docs/5.3/getting-started/introduction/
 
-[(https://github.com/NanthiniMoha/TNSDC-FWD-DIGITAL_PORTFOLIO)]
+https://github.com/NanthiniMoha/TNSDC-FWD-DIGITAL_PORTFOLIO
 
 👩‍💻 Developer
 
