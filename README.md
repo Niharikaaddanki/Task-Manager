@@ -82,6 +82,7 @@ Export tasks as JSON
 💻 Version-controlled on GitHub
 
 🔗 Live Demo: (https://niharikaaddanki.github.io/Task-Manager/)
+
 💾 Repository Link: (https://github.com/Niharikaaddanki/Task-Manager)
 
 
@@ -129,5 +130,7 @@ https://github.com/NanthiniMoha/TNSDC-FWD-DIGITAL_PORTFOLIO
 👩‍💻 Developer
 
 Addanki Satya Niharika
+
 Department of Electrical and Electronics Engineering
+
 Pragati Engineering College
